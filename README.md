@@ -7,7 +7,7 @@ Website Preview
 ![Website Screenshot](images/smisek.jpeg)
 
 Technologies
-
+<hr>
 HTML
 
 CSS
