@@ -4,7 +4,7 @@ A website dedicated to bringing back your white smile!
 
 Website Preview
 
-
+![Website Screenshot](images/smisek.jpeg)
 
 Technologies
 
